@@ -1,0 +1,222 @@
+=========================
+GIT COMMANDS - STEP BY STEP
+=========================
+
+1. Check Git version
+--------------------
+git --version
+
+
+2. Configure Git (First time only)
+----------------------------------
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
+
+Check configuration:
+git config --list
+
+
+3. Clone an Existing Repository
+-------------------------------
+git clone <repository-url>
+
+Example:
+git clone https://github.com/username/Github-practice.git
+
+
+4. Navigate to Project
+----------------------
+cd Github-practice
+
+
+5. Check Current Status
+-----------------------
+git status
+
+
+6. Check Current Branch
+-----------------------
+git branch
+
+
+7. View Remote Repository
+-------------------------
+git remote -v
+
+
+8. Create a New File
+--------------------
+touch filename.txt
+
+OR create it manually using VS Code.
+
+
+9. Stage All Changes
+--------------------
+git add .
+
+
+10. Stage a Specific File
+-------------------------
+git add test.py
+
+
+11. Check Status Again
+----------------------
+git status
+
+
+12. Commit Changes
+------------------
+git commit -m "Add Python Hello World program"
+
+
+13. Push Changes to GitHub
+--------------------------
+For main branch:
+git push origin main
+
+For master branch:
+git push origin master
+
+
+14. Pull Latest Changes
+-----------------------
+git pull origin main
+
+OR
+
+git pull origin master
+
+
+15. View Commit History
+-----------------------
+git log
+
+Short format:
+git log --oneline
+
+
+16. Check Differences
+---------------------
+See unstaged changes:
+git diff
+
+See staged changes:
+git diff --staged
+
+
+17. Create a New Branch
+-----------------------
+git checkout -b feature-name
+
+
+18. Switch Branch
+-----------------
+git checkout main
+
+OR
+
+git switch main
+
+
+19. Merge Branch
+----------------
+git checkout main
+git merge feature-name
+
+
+20. Delete a Branch
+-------------------
+git branch -d feature-name
+
+
+21. Remove a File from Git Tracking
+-----------------------------------
+git rm filename.txt
+
+
+22. Ignore Files/Folders
+------------------------
+Create .gitignore
+
+Example:
+.vscode/
+node_modules/
+.env
+
+
+23. Check Remote URL
+--------------------
+git remote get-url origin
+
+
+24. Change Remote URL
+---------------------
+git remote set-url origin <new-repository-url>
+
+
+25. Fetch Changes
+-----------------
+git fetch
+
+
+26. Clone Repository into Current Folder
+----------------------------------------
+git clone <repository-url> .
+
+
+27. Undo Staged File
+--------------------
+git restore --staged filename.txt
+
+
+28. Discard Local Changes
+-------------------------
+git restore filename.txt
+
+
+29. Remove Untracked Files
+--------------------------
+git clean -f
+
+
+30. Show Repository Information
+-------------------------------
+git remote show origin
+
+
+=========================
+DAILY GIT WORKFLOW
+=========================
+
+1. Open project
+cd Github-practice
+
+2. Check status
+git status
+
+3. Pull latest changes
+git pull origin main
+
+4. Make changes
+
+5. Stage changes
+git add .
+
+6. Commit
+git commit -m "Describe your changes"
+
+7. Push
+git push origin main
+
+=========================
+FIRST PUSH TO GITHUB
+=========================
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin <repository-url>
+git push -u origin main
