@@ -1,4 +1,4 @@
 #!/usr/bin/env python3
-"""A simple program that prints Hello, World!."""
+"""Simple Hello World program."""
 
 print("Hello, World!")
